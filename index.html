@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Nilva Maria Pimentel — Advocacia e Consultoria</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=""/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        "surface": "#FAFAF8", "surface-container-low": "#F5F2EF", "on-primary-container": "#FFFFFF",
+        "background": "#FAFAF8", "secondary-fixed-dim": "#D4C8BC", "surface-bright": "#FFFFFF",
+        "surface-dim": "#E0DBD5", "inverse-surface": "#1A1714", "on-surface": "#1A1714",
+        "inverse-primary": "#F08080", "on-secondary-container": "#5C4A42", "surface-variant": "#EDE8E2",
+        "on-error-container": "#93000A", "error-container": "#FFDAD6", "on-surface-variant": "#4F4A46",
+        "on-tertiary-container": "#F5F0EB", "primary-container": "#C0121C", "secondary-container": "#EDE8E2",
+        "on-error": "#FFFFFF", "surface-container-highest": "#E2DDD8", "primary-fixed": "#FFDAD8",
+        "on-secondary-fixed": "#1A1A1A", "on-tertiary": "#FFFFFF", "on-primary-fixed": "#3E0000",
+        "primary-fixed-dim": "#F08080", "error": "#BA1A1A", "outline-variant": "#D0CAC4",
+        "secondary-fixed": "#EDE8E2", "tertiary-container": "#6B6560", "surface-container-lowest": "#FFFFFF",
+        "inverse-on-surface": "#F5F0EB", "on-tertiary-fixed": "#1D1B17", "on-secondary": "#FFFFFF",
+        "on-primary": "#FFFFFF", "primary": "#C0121C", "outline": "#8A8078", "on-background": "#1A1714",
+        "tertiary-fixed": "#E5DFD8", "on-tertiary-fixed-variant": "#494641", "surface-container": "#EEEAE5",
+        "tertiary": "#6B6560", "secondary": "#6B5C4C", "on-primary-fixed-variant": "#8B0000",
+        "surface-tint": "#A50F18", "surface-container-high": "#E8E3DE", "on-secondary-fixed-variant": "#524436"
+      },
+      borderRadius: { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "9999px" },
+      spacing: {
+        "margin-mobile": "20px", "container-max": "1280px", "gutter": "24px",
+        "section-gap": "120px", "unit": "8px", "margin-desktop": "64px"
+      },
+      fontFamily: {
+        "label-md": ["Lato", "sans-serif"], "body-md": ["Lato", "sans-serif"],
+        "h3": ["Cormorant Garamond", "serif"], "h2": ["Cormorant Garamond", "serif"],
+        "h1": ["Cormorant Garamond", "serif"], "body-lg": ["Lato", "sans-serif"],
+        "display": ["Cormorant Garamond", "serif"]
+      },
+      fontSize: {
+        "label-md": ["0.8125rem", { lineHeight: "1.2", letterSpacing: "0.08em", fontWeight: "700" }],
+        "body-md": ["1rem", { lineHeight: "1.7", fontWeight: "400" }],
+        "h3": ["2rem", { lineHeight: "1.3", fontWeight: "500" }],
+        "h2": ["2.75rem", { lineHeight: "1.2", fontWeight: "400" }],
+        "h1": ["3.5rem", { lineHeight: "1.15", fontWeight: "400" }],
+        "body-lg": ["1.0625rem", { lineHeight: "1.75", fontWeight: "300" }],
+        "display": ["5.5rem", { lineHeight: "1.05", letterSpacing: "-0.01em", fontWeight: "400" }]
+      }
+    }
+  }
+}
+</script>
+<style>
+.material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+.faq-answer { max-height: 0; overflow: hidden; transition: max-height 0.35s ease; }
+</style>
+</head>
+<body class="bg-background text-on-background font-body-md antialiased overflow-x-hidden">
+
+<!-- NAVBAR -->
+<header class="fixed top-0 z-50 w-full bg-[#FAFAF8]/92 backdrop-blur-md border-b border-[#DDD8D1] shadow-[0_8px_30px_rgb(26,23,20,0.05)]">
+  <div class="flex justify-between items-center w-full px-8 py-4 max-w-7xl mx-auto">
+    <a href="index.html">
+      <img src="Mlogo_NMP_escrita_Image_logom_NMP.png" alt="Nilva Maria Pimentel" class="h-14 w-auto"/>
+    </a>
+    <nav class="hidden md:flex items-center gap-8">
+      <a href="index.html" class="text-[#C0121C] font-label-md uppercase tracking-widest text-xs transition-colors">Início</a>
+      <a href="sobre.html" class="text-stone-500 font-label-md uppercase tracking-widest text-xs hover:text-[#C0121C] transition-colors">Sobre</a>
+      <a href="areas.html" class="text-stone-500 font-label-md uppercase tracking-widest text-xs hover:text-[#C0121C] transition-colors">Áreas de Atuação</a>
+      <a href="contato.html" class="text-stone-500 font-label-md uppercase tracking-widest text-xs hover:text-[#C0121C] transition-colors">Contato</a>
+    </nav>
+    <a href="contato.html" class="hidden md:block px-7 py-2.5 bg-[#C0121C] text-white rounded-DEFAULT font-label-md text-label-md hover:bg-[#A50F18] transition-colors tracking-widest text-xs uppercase">Agendar Consulta</a>
+    <button id="menu-btn" class="md:hidden text-[#C0121C]" aria-label="Abrir menu">
+      <span class="material-symbols-outlined text-2xl">menu</span>
+    </button>
+  </div>
+  <div id="mobile-menu" class="hidden border-t border-[#DDD8D1] bg-[#FAFAF8] px-8 py-6 flex flex-col gap-4">
+    <a href="index.html" class="text-[#C0121C] font-label-md uppercase tracking-widest text-xs py-2">Início</a>
+    <a href="sobre.html" class="text-stone-500 font-label-md uppercase tracking-widest text-xs py-2 hover:text-[#C0121C] transition-colors">Sobre</a>
+    <a href="areas.html" class="text-stone-500 font-label-md uppercase tracking-widest text-xs py-2 hover:text-[#C0121C] transition-colors">Áreas de Atuação</a>
+    <a href="contato.html" class="text-stone-500 font-label-md uppercase tracking-widest text-xs py-2 hover:text-[#C0121C] transition-colors">Contato</a>
+    <a href="contato.html" class="mt-2 px-7 py-3 bg-[#C0121C] text-white rounded-DEFAULT font-label-md uppercase tracking-widest text-xs text-center hover:bg-[#A50F18] transition-colors">Agendar Consulta</a>
+  </div>
+</header>
+
+<main class="pt-[88px]">
+
+<!-- HERO -->
+<section class="relative min-h-[870px] flex items-center bg-surface-container-low">
+  <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop w-full grid md:grid-cols-2 gap-gutter items-center">
+    <div class="space-y-8 z-10 py-12">
+      <h1 class="font-display text-[3rem] md:text-display text-on-background" style="line-height:1.05; letter-spacing:-0.01em;">
+        Excelência em<br/><span class="text-primary-container italic">Consultoria Jurídica</span>
+      </h1>
+      <p class="font-body-lg text-body-lg text-on-surface-variant max-w-lg">
+        Atendimento humanizado e estratégico para proteger seus direitos e garantir a melhor resolução para suas causas civis e familiares.
+      </p>
+      <div class="flex flex-col sm:flex-row gap-4 pt-4">
+        <a href="contato.html" class="px-8 py-4 bg-primary-container text-on-primary-container rounded-DEFAULT font-label-md text-label-md uppercase tracking-widest hover:bg-[#A50F18] transition-colors text-center">Fale conosco</a>
+        <a href="contato.html" class="px-8 py-4 border border-outline text-on-surface rounded-DEFAULT font-label-md text-label-md uppercase tracking-widest hover:bg-surface-variant transition-colors text-center">Agendar consulta</a>
+      </div>
+    </div>
+    <div class="relative h-[500px] md:h-[700px] w-full rounded-t-[120px] md:rounded-t-[180px] overflow-hidden shadow-2xl">
+      <img alt="Dr.ª Nilva Maria Pimentel" class="absolute inset-0 w-full h-full object-cover object-top" src="imagem_hero.png"/>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST BAR -->
+<section class="bg-surface-variant py-12 border-y border-outline-variant">
+  <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center divide-y md:divide-y-0 md:divide-x divide-outline-variant">
+      <div class="flex flex-col items-center gap-4 py-4 md:py-0">
+        <span class="material-symbols-outlined text-3xl text-primary-container" style="font-variation-settings:'FILL' 1;">handshake</span>
+        <span class="font-label-md text-label-md text-on-surface uppercase tracking-widest">Atendimento Personalizado</span>
+      </div>
+      <div class="flex flex-col items-center gap-4 py-4 md:py-0">
+        <span class="material-symbols-outlined text-3xl text-primary-container" style="font-variation-settings:'FILL' 1;">gavel</span>
+        <span class="font-label-md text-label-md text-on-surface uppercase tracking-widest">Experiência Jurídica</span>
+      </div>
+      <div class="flex flex-col items-center gap-4 py-4 md:py-0">
+        <span class="material-symbols-outlined text-3xl text-primary-container" style="font-variation-settings:'FILL' 1;">workspace_premium</span>
+        <span class="font-label-md text-label-md text-on-surface uppercase tracking-widest">Compromisso com Resultados</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SOBRE PREVIEW -->
+<section class="py-section-gap">
+  <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+    <div class="grid md:grid-cols-2 gap-16 items-center">
+      <div class="order-2 md:order-1 relative">
+        <div class="w-full aspect-square max-w-[420px] mx-auto rounded-xl shadow-xl overflow-hidden">
+          <img alt="Escritório da Dra. Nilva Maria Pimentel" class="w-full h-full object-cover" src="imagem_1.png"/>
+        </div>
+      </div>
+      <div class="order-1 md:order-2 space-y-8">
+        <h2 class="font-h2 text-h2 text-on-background">A face humana<br/><span class="italic text-primary-container">por trás da advocacia.</span></h2>
+        <p class="font-body-md text-body-md text-on-surface-variant">
+          Acredito que por trás de cada processo existe uma história de vida. Minha missão é oferecer um suporte jurídico que vai além da técnica: um olhar atento, ético e transparente para as suas necessidades. Com anos de dedicação, construí uma prática focada na resolução pacífica e assertiva de conflitos.
+        </p>
+        <a href="sobre.html" class="inline-block py-3 border-b-2 border-primary-container text-primary-container font-label-md text-label-md uppercase tracking-widest hover:opacity-80 transition-opacity mt-4">
+          Saiba mais sobre Nilva
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ÁREAS DE ATUAÇÃO -->
+<section class="py-section-gap bg-surface-container-lowest">
+  <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop space-y-12">
+    <div class="text-center max-w-2xl mx-auto space-y-4">
+      <h2 class="font-h2 text-h2 text-on-background">Áreas de <span class="italic text-primary-container">Atuação</span></h2>
+      <p class="font-body-md text-body-md text-on-surface-variant">Foco total nas esferas que mais impactam sua vida e seu patrimônio.</p>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 auto-rows-[250px]">
+      <div class="md:col-span-2 bg-surface-container rounded-xl p-10 flex flex-col justify-end relative overflow-hidden group cursor-pointer">
+        <div class="absolute inset-0 bg-surface-variant/50 group-hover:bg-surface-variant/20 transition-colors duration-500 z-0"></div>
+        <div class="relative z-10 space-y-2">
+          <span class="material-symbols-outlined text-4xl text-primary-container mb-4 block" style="font-variation-settings:'FILL' 1;">account_balance</span>
+          <h3 class="font-h3 text-h3 text-on-background">Direito Civil</h3>
+          <p class="font-body-md text-body-md text-on-surface-variant max-w-md">Contratos, obrigações, responsabilidade civil e proteção de direitos fundamentais.</p>
+        </div>
+      </div>
+      <div class="bg-secondary-fixed-dim rounded-xl p-8 flex flex-col justify-between cursor-pointer hover:shadow-md transition-shadow">
+        <span class="material-symbols-outlined text-3xl text-on-surface" style="font-variation-settings:'FILL' 1;">family_restroom</span>
+        <div>
+          <h3 class="font-h3 text-h3 text-on-background mb-2">Família</h3>
+          <p class="font-body-md text-body-md text-on-surface-variant text-sm">Divórcios, pensão, guarda e sucessões com sensibilidade.</p>
+        </div>
+      </div>
+      <div class="bg-surface-dim rounded-xl p-8 flex flex-col justify-between cursor-pointer hover:shadow-md transition-shadow">
+        <span class="material-symbols-outlined text-3xl text-on-surface" style="font-variation-settings:'FILL' 1;">elderly</span>
+        <div>
+          <h3 class="font-h3 text-h3 text-on-background mb-2">Previdenciário</h3>
+          <p class="font-body-md text-body-md text-on-surface-variant text-sm">Garantindo seus direitos para um futuro tranquilo.</p>
+        </div>
+      </div>
+      <div class="md:col-span-2 bg-surface-container rounded-xl p-10 flex flex-col justify-end relative overflow-hidden group cursor-pointer">
+        <div class="absolute inset-0 bg-secondary-container/30 group-hover:bg-secondary-container/10 transition-colors duration-500 z-0"></div>
+        <div class="relative z-10 space-y-2 flex flex-col items-end text-right">
+          <span class="material-symbols-outlined text-4xl text-primary-container mb-4 block" style="font-variation-settings:'FILL' 1;">work</span>
+          <h3 class="font-h3 text-h3 text-on-background">Trabalhista</h3>
+          <p class="font-body-md text-body-md text-on-surface-variant max-w-md">Defesa de direitos nas relações de trabalho com foco em justiça.</p>
+        </div>
+      </div>
+    </div>
+    <div class="text-center pt-4">
+      <a href="areas.html" class="inline-block px-8 py-3 border border-outline text-on-surface rounded-DEFAULT font-label-md text-label-md uppercase tracking-widest hover:bg-surface-variant transition-colors">Ver todas as áreas</a>
+    </div>
+  </div>
+</section>
+
+<!-- DIFERENCIAIS -->
+<section class="py-section-gap bg-surface-container-low">
+  <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop space-y-12">
+    <div class="max-w-2xl space-y-4">
+      <span class="font-label-md text-label-md text-primary uppercase tracking-widest">Por que nos escolher</span>
+      <h2 class="font-h2 text-h2 text-on-background">O que nos <span class="italic text-primary-container">diferencia</span></h2>
+      <p class="font-body-md text-body-md text-on-surface-variant">Mais do que advocacia técnica — um compromisso com a sua história, seus direitos e sua tranquilidade.</p>
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-8 flex flex-col gap-5 hover:shadow-[0_12px_40px_rgba(26,23,20,0.08)] transition-shadow duration-300">
+        <div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center">
+          <span class="material-symbols-outlined text-primary-container" style="font-variation-settings:'FILL' 1;">favorite</span>
+        </div>
+        <div class="space-y-2">
+          <h3 class="font-['Cormorant_Garamond'] text-2xl font-medium text-on-background leading-snug">Atendimento Humanizado</h3>
+          <p class="font-body-md text-body-md text-on-surface-variant text-sm">Tratamos cada caso com atenção individualizada e empatia genuína, colocando você no centro de tudo.</p>
+        </div>
+      </div>
+      <div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-8 flex flex-col gap-5 hover:shadow-[0_12px_40px_rgba(26,23,20,0.08)] transition-shadow duration-300">
+        <div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center">
+          <span class="material-symbols-outlined text-primary-container" style="font-variation-settings:'FILL' 1;">visibility</span>
+        </div>
+        <div class="space-y-2">
+          <h3 class="font-['Cormorant_Garamond'] text-2xl font-medium text-on-background leading-snug">Transparência Total</h3>
+          <p class="font-body-md text-body-md text-on-surface-variant text-sm">Informamos cada etapa do processo com clareza e honestidade, sem surpresas ou promessas vazias.</p>
+        </div>
+      </div>
+      <div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-8 flex flex-col gap-5 hover:shadow-[0_12px_40px_rgba(26,23,20,0.08)] transition-shadow duration-300">
+        <div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center">
+          <span class="material-symbols-outlined text-primary-container" style="font-variation-settings:'FILL' 1;">military_tech</span>
+        </div>
+        <div class="space-y-2">
+          <h3 class="font-['Cormorant_Garamond'] text-2xl font-medium text-on-background leading-snug">Experiência Comprovada</h3>
+          <p class="font-body-md text-body-md text-on-surface-variant text-sm">Anos de atuação e resultados consistentes nas áreas que mais impactam sua vida, família e trabalho.</p>
+        </div>
+      </div>
+      <div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-8 flex flex-col gap-5 hover:shadow-[0_12px_40px_rgba(26,23,20,0.08)] transition-shadow duration-300">
+        <div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center">
+          <span class="material-symbols-outlined text-primary-container" style="font-variation-settings:'FILL' 1;">shield</span>
+        </div>
+        <div class="space-y-2">
+          <h3 class="font-['Cormorant_Garamond'] text-2xl font-medium text-on-background leading-snug">Sigilo e Ética</h3>
+          <p class="font-body-md text-body-md text-on-surface-variant text-sm">Compromisso absoluto com a confidencialidade e os princípios éticos da profissão em cada consulta.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DEPOIMENTOS -->
+<section class="py-section-gap">
+  <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop space-y-12">
+    <div class="text-center max-w-2xl mx-auto space-y-4">
+      <span class="font-label-md text-label-md text-primary uppercase tracking-widest">Depoimentos</span>
+      <h2 class="font-h2 text-h2 text-on-background">O que dizem nossos <span class="italic text-primary-container">clientes</span></h2>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="bg-surface-container-low border border-outline-variant rounded-xl p-8 flex flex-col gap-6">
+        <span class="material-symbols-outlined text-5xl text-primary opacity-20" style="font-variation-settings:'FILL' 1;">format_quote</span>
+        <p class="font-['Cormorant_Garamond'] text-[1.25rem] leading-relaxed text-on-surface italic flex-grow">
+          "A Dra. Nilva transformou uma situação que parecia sem saída em uma solução justa e rápida. Profissional excepcional, com um cuidado humano que raramente se encontra."
+        </p>
+        <div class="pt-4 border-t border-outline-variant">
+          <p class="font-label-md text-label-md text-on-surface uppercase tracking-widest">Maria Helena S.</p>
+          <p class="font-body-md text-body-md text-on-surface-variant text-sm mt-1">Processo de divórcio</p>
+        </div>
+      </div>
+      <div class="bg-secondary-container border border-outline-variant rounded-xl p-8 flex flex-col gap-6">
+        <span class="material-symbols-outlined text-5xl text-primary opacity-20" style="font-variation-settings:'FILL' 1;">format_quote</span>
+        <p class="font-['Cormorant_Garamond'] text-[1.25rem] leading-relaxed text-on-surface italic flex-grow">
+          "Fui atendido com muito cuidado em um processo trabalhista delicado. A transparência e o profissionalismo da Dra. Nilva me deram segurança do início ao fim."
+        </p>
+        <div class="pt-4 border-t border-outline-variant">
+          <p class="font-label-md text-label-md text-on-surface uppercase tracking-widest">Carlos Eduardo M.</p>
+          <p class="font-body-md text-body-md text-on-surface-variant text-sm mt-1">Causa trabalhista</p>
+        </div>
+      </div>
+      <div class="bg-surface-container-low border border-outline-variant rounded-xl p-8 flex flex-col gap-6">
+        <span class="material-symbols-outlined text-5xl text-primary opacity-20" style="font-variation-settings:'FILL' 1;">format_quote</span>
+        <p class="font-['Cormorant_Garamond'] text-[1.25rem] leading-relaxed text-on-surface italic flex-grow">
+          "Consegui minha aposentadoria por invalidez após anos tentando sozinha. A Dra. Nilva cuidou de tudo com atenção e dedicação. Gratidão enorme."
+        </p>
+        <div class="pt-4 border-t border-outline-variant">
+          <p class="font-label-md text-label-md text-on-surface uppercase tracking-widest">Ana Paula R.</p>
+          <p class="font-body-md text-body-md text-on-surface-variant text-sm mt-1">Direito Previdenciário</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="py-section-gap bg-surface-variant">
+  <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+    <div class="max-w-3xl mx-auto space-y-12">
+      <div class="text-center space-y-4">
+        <span class="font-label-md text-label-md text-primary uppercase tracking-widest">Tire suas dúvidas</span>
+        <h2 class="font-h2 text-h2 text-on-background">Perguntas <span class="italic text-primary-container">Frequentes</span></h2>
+      </div>
+      <div class="divide-y divide-outline-variant border border-outline-variant rounded-xl overflow-hidden bg-surface-container-lowest">
+        <div class="faq-item">
+          <button class="faq-trigger w-full flex justify-between items-center px-8 py-6 text-left hover:bg-surface-container transition-colors">
+            <span class="font-body-lg text-body-lg text-on-surface font-semibold pr-4">Como funciona a primeira consulta?</span>
+            <span class="material-symbols-outlined faq-icon text-primary-container flex-shrink-0">add</span>
+          </button>
+          <div class="faq-answer">
+            <p class="font-body-md text-body-md text-on-surface-variant px-8 pb-6">A primeira consulta é um momento de escuta e análise. Você nos apresenta sua situação com detalhes e a Dra. Nilva avalia os aspectos jurídicos do caso, orienta sobre os caminhos possíveis e esclarece os próximos passos. Pode ser presencial ou online.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-trigger w-full flex justify-between items-center px-8 py-6 text-left hover:bg-surface-container transition-colors">
+            <span class="font-body-lg text-body-lg text-on-surface font-semibold pr-4">Quais documentos devo trazer para a consulta?</span>
+            <span class="material-symbols-outlined faq-icon text-primary-container flex-shrink-0">add</span>
+          </button>
+          <div class="faq-answer">
+            <p class="font-body-md text-body-md text-on-surface-variant px-8 pb-6">Depende da área do seu caso, mas em geral: documento de identidade, CPF e qualquer documentação relacionada ao assunto (contratos, notificações, decisões anteriores, comprovantes). Ao agendar, orientamos sobre os documentos específicos para a sua situação.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-trigger w-full flex justify-between items-center px-8 py-6 text-left hover:bg-surface-container transition-colors">
+            <span class="font-body-lg text-body-lg text-on-surface font-semibold pr-4">Quanto tempo dura um processo judicial?</span>
+            <span class="material-symbols-outlined faq-icon text-primary-container flex-shrink-0">add</span>
+          </button>
+          <div class="faq-answer">
+            <p class="font-body-md text-body-md text-on-surface-variant px-8 pb-6">O tempo varia conforme a complexidade do caso, a instância e a natureza da demanda. Processos mais simples podem ser resolvidos em meses; casos mais complexos podem levar anos. Nossa atuação busca sempre a resolução mais ágil e eficaz possível, inclusive por meios extrajudiciais quando cabível.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-trigger w-full flex justify-between items-center px-8 py-6 text-left hover:bg-surface-container transition-colors">
+            <span class="font-body-lg text-body-lg text-on-surface font-semibold pr-4">O atendimento pode ser feito de forma online?</span>
+            <span class="material-symbols-outlined faq-icon text-primary-container flex-shrink-0">add</span>
+          </button>
+          <div class="faq-answer">
+            <p class="font-body-md text-body-md text-on-surface-variant px-8 pb-6">Sim. Oferecemos consultas por videochamada para clientes que não podem comparecer presencialmente. O atendimento online tem a mesma qualidade e sigilo das consultas presenciais. Entre em contato para agendar.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-trigger w-full flex justify-between items-center px-8 py-6 text-left hover:bg-surface-container transition-colors">
+            <span class="font-body-lg text-body-lg text-on-surface font-semibold pr-4">Como são calculados os honorários advocatícios?</span>
+            <span class="material-symbols-outlined faq-icon text-primary-container flex-shrink-0">add</span>
+          </button>
+          <div class="faq-answer">
+            <p class="font-body-md text-body-md text-on-surface-variant px-8 pb-6">Os honorários são definidos de forma transparente na primeira consulta, levando em conta a complexidade do caso, o tempo estimado de atuação e a natureza do serviço. Trabalhamos com modelos de honorários fixos, por hora ou por êxito, sempre em conformidade com a tabela da OAB.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-trigger w-full flex justify-between items-center px-8 py-6 text-left hover:bg-surface-container transition-colors">
+            <span class="font-body-lg text-body-lg text-on-surface font-semibold pr-4">O que é o sigilo profissional e como ele me protege?</span>
+            <span class="material-symbols-outlined faq-icon text-primary-container flex-shrink-0">add</span>
+          </button>
+          <div class="faq-answer">
+            <p class="font-body-md text-body-md text-on-surface-variant px-8 pb-6">O sigilo profissional é um dever ético e legal do advogado. Tudo o que você compartilha conosco é estritamente confidencial e não pode ser divulgado a terceiros. Isso garante que você possa falar com total liberdade e honestidade sobre sua situação.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="py-24 bg-primary-container relative overflow-hidden">
+  <div class="max-w-4xl mx-auto px-margin-mobile text-center relative z-10 space-y-8">
+    <h2 class="font-h2 text-h2 text-on-primary-container">Precisa de orientação jurídica?</h2>
+    <p class="font-body-lg text-body-lg text-on-primary-container/80">Estamos prontos para analisar seu caso com a dedicação e o sigilo que você merece.</p>
+    <a href="contato.html" class="inline-block mt-8 px-10 py-4 bg-on-primary-container text-primary-container rounded-DEFAULT font-label-md text-label-md uppercase tracking-widest hover:bg-surface transition-colors shadow-lg">Agendar Reunião Inicial</a>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="w-full border-t border-[#DDD8D1] bg-[#F0EDE8]">
+  <div class="w-full py-12 px-8 flex flex-col md:flex-row justify-between items-center max-w-7xl mx-auto gap-6">
+    <img src="Mlogo_NMP_escrita_Image_logom_NMP.png" alt="Nilva Maria Pimentel" class="h-10 w-auto"/>
+    <p class="font-sans text-sm tracking-wide text-stone-600 text-center">© 2025 Nilva Maria Pimentel. Excelência em Assessoria Jurídica.</p>
+    <nav class="flex flex-wrap justify-center gap-6">
+      <a href="#" class="font-sans text-sm text-stone-500 hover:text-[#C0121C] transition-colors">Política de Privacidade</a>
+      <a href="#" class="font-sans text-sm text-stone-500 hover:text-[#C0121C] transition-colors">Termos de Serviço</a>
+      <a href="#" class="font-sans text-sm text-stone-500 hover:text-[#C0121C] transition-colors">Avisos Legais</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+  const menuBtn = document.getElementById('menu-btn');
+  const mobileMenu = document.getElementById('mobile-menu');
+  menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+
+  document.querySelectorAll('.faq-trigger').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const answer = btn.nextElementSibling;
+      const icon = btn.querySelector('.faq-icon');
+      const isOpen = answer.style.maxHeight && answer.style.maxHeight !== '0px';
+      document.querySelectorAll('.faq-answer').forEach(a => a.style.maxHeight = '0px');
+      document.querySelectorAll('.faq-icon').forEach(i => i.textContent = 'add');
+      if (!isOpen) { answer.style.maxHeight = answer.scrollHeight + 'px'; icon.textContent = 'remove'; }
+    });
+  });
+</script>
+</body>
+</html>

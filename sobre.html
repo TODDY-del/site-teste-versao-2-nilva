@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Sobre — Nilva Maria Pimentel</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=""/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        "surface": "#FAFAF8", "surface-container-low": "#F5F2EF", "on-primary-container": "#FFFFFF",
+        "background": "#FAFAF8", "secondary-fixed-dim": "#D4C8BC", "surface-bright": "#FFFFFF",
+        "surface-dim": "#E0DBD5", "inverse-surface": "#1A1714", "on-surface": "#1A1714",
+        "inverse-primary": "#F08080", "on-secondary-container": "#5C4A42", "surface-variant": "#EDE8E2",
+        "on-error-container": "#93000A", "error-container": "#FFDAD6", "on-surface-variant": "#4F4A46",
+        "on-tertiary-container": "#F5F0EB", "primary-container": "#C0121C", "secondary-container": "#EDE8E2",
+        "on-error": "#FFFFFF", "surface-container-highest": "#E2DDD8", "primary-fixed": "#FFDAD8",
+        "on-secondary-fixed": "#1A1A1A", "on-tertiary": "#FFFFFF", "on-primary-fixed": "#3E0000",
+        "primary-fixed-dim": "#F08080", "error": "#BA1A1A", "outline-variant": "#D0CAC4",
+        "secondary-fixed": "#EDE8E2", "tertiary-container": "#6B6560", "surface-container-lowest": "#FFFFFF",
+        "inverse-on-surface": "#F5F0EB", "on-tertiary-fixed": "#1D1B17", "on-secondary": "#FFFFFF",
+        "on-primary": "#FFFFFF", "primary": "#C0121C", "outline": "#8A8078", "on-background": "#1A1714",
+        "tertiary-fixed": "#E5DFD8", "on-tertiary-fixed-variant": "#494641", "surface-container": "#EEEAE5",
+        "tertiary": "#6B6560", "secondary": "#6B5C4C", "on-primary-fixed-variant": "#8B0000",
+        "surface-tint": "#A50F18", "surface-container-high": "#E8E3DE", "on-secondary-fixed-variant": "#524436"
+      },
+      borderRadius: { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "9999px" },
+      spacing: {
+        "margin-mobile": "20px", "container-max": "1280px", "gutter": "24px",
+        "section-gap": "120px", "unit": "8px", "margin-desktop": "64px"
+      },
+      fontFamily: {
+        "label-md": ["Lato", "sans-serif"], "body-md": ["Lato", "sans-serif"],
+        "h3": ["Cormorant Garamond", "serif"], "h2": ["Cormorant Garamond", "serif"],
+        "h1": ["Cormorant Garamond", "serif"], "body-lg": ["Lato", "sans-serif"],
+        "display": ["Cormorant Garamond", "serif"]
+      },
+      fontSize: {
+        "label-md": ["0.8125rem", { lineHeight: "1.2", letterSpacing: "0.08em", fontWeight: "700" }],
+        "body-md": ["1rem", { lineHeight: "1.7", fontWeight: "400" }],
+        "h3": ["2rem", { lineHeight: "1.3", fontWeight: "500" }],
+        "h2": ["2.75rem", { lineHeight: "1.2", fontWeight: "400" }],
+        "h1": ["3.5rem", { lineHeight: "1.15", fontWeight: "400" }],
+        "body-lg": ["1.0625rem", { lineHeight: "1.75", fontWeight: "300" }],
+        "display": ["5.5rem", { lineHeight: "1.05", letterSpacing: "-0.01em", fontWeight: "400" }]
+      }
+    }
+  }
+}
+</script>
+<style>
+.material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+</style>
+</head>
+<body class="bg-surface text-on-surface font-body-md antialiased overflow-x-hidden">
+
+<!-- NAVBAR -->
+<header class="fixed top-0 z-50 w-full bg-[#FAFAF8]/92 backdrop-blur-md border-b border-[#DDD8D1] shadow-[0_8px_30px_rgb(26,23,20,0.05)]">
+  <div class="flex justify-between items-center w-full px-8 py-4 max-w-7xl mx-auto">
+    <a href="index.html">
+      <img src="Mlogo_NMP_escrita_Image_logom_NMP.png" alt="Nilva Maria Pimentel" class="h-14 w-auto"/>
+    </a>
+    <nav class="hidden md:flex items-center gap-8">
+      <a href="index.html" class="text-stone-500 font-label-md uppercase tracking-widest text-xs hover:text-[#C0121C] transition-colors">Início</a>
+      <a href="sobre.html" class="text-[#C0121C] font-label-md uppercase tracking-widest text-xs transition-colors">Sobre</a>
+      <a href="areas.html" class="text-stone-500 font-label-md uppercase tracking-widest text-xs hover:text-[#C0121C] transition-colors">Áreas de Atuação</a>
+      <a href="contato.html" class="text-stone-500 font-label-md uppercase tracking-widest text-xs hover:text-[#C0121C] transition-colors">Contato</a>
+    </nav>
+    <a href="contato.html" class="hidden md:block px-7 py-2.5 bg-[#C0121C] text-white rounded-DEFAULT font-label-md text-label-md hover:bg-[#A50F18] transition-colors tracking-widest text-xs uppercase">Agendar Consulta</a>
+    <button id="menu-btn" class="md:hidden text-[#C0121C]" aria-label="Abrir menu">
+      <span class="material-symbols-outlined text-2xl">menu</span>
+    </button>
+  </div>
+  <div id="mobile-menu" class="hidden border-t border-[#DDD8D1] bg-[#FAFAF8] px-8 py-6 flex flex-col gap-4">
+    <a href="index.html" class="text-stone-500 font-label-md uppercase tracking-widest text-xs py-2 hover:text-[#C0121C] transition-colors">Início</a>
+    <a href="sobre.html" class="text-[#C0121C] font-label-md uppercase tracking-widest text-xs py-2">Sobre</a>
+    <a href="areas.html" class="text-stone-500 font-label-md uppercase tracking-widest text-xs py-2 hover:text-[#C0121C] transition-colors">Áreas de Atuação</a>
+    <a href="contato.html" class="text-stone-500 font-label-md uppercase tracking-widest text-xs py-2 hover:text-[#C0121C] transition-colors">Contato</a>
+    <a href="contato.html" class="mt-2 px-7 py-3 bg-[#C0121C] text-white rounded-DEFAULT font-label-md uppercase tracking-widest text-xs text-center hover:bg-[#A50F18] transition-colors">Agendar Consulta</a>
+  </div>
+</header>
+
+<main class="pt-[88px] w-full overflow-hidden">
+
+<!-- HERO STORY -->
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-section-gap">
+  <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center">
+    <div class="lg:col-span-6 flex flex-col gap-8 pr-0 lg:pr-12">
+      <span class="font-label-md text-label-md text-primary tracking-widest uppercase">A Advogada por Trás do Nome</span>
+      <h1 class="font-display text-[2.5rem] md:text-display text-on-surface" style="line-height:1.05; letter-spacing:-0.01em;">
+        Uma advocacia fundada na empatia e na excelência rigorosa.
+      </h1>
+      <div class="space-y-6 text-on-surface-variant font-body-lg text-body-lg">
+        <p>Nilva Maria Pimentel fundou seu escritório boutique para oferecer uma alternativa à impessoalidade dos grandes escritórios de advocacia. Com mais de uma década de dedicação, sua abordagem é fundamentalmente centrada no ser humano — reconhecendo que por trás de cada disputa jurídica existe uma pessoa em busca de clareza, proteção e resolução.</p>
+        <p>Acreditamos que a assessoria jurídica de autoridade não exige uma postura abrasiva. O verdadeiro poder no tribunal e na mesa de negociação nasce da preparação meticulosa, do conhecimento profundo da lei e do compromisso inabalável com os interesses genuínos de cada cliente.</p>
+      </div>
+    </div>
+    <div class="lg:col-span-6 mt-12 lg:mt-0 relative">
+      <div class="absolute -inset-4 bg-surface-container-low rounded-xl -z-10"></div>
+      <div class="w-full aspect-[3/4] bg-gradient-to-b from-secondary-fixed-dim to-surface-dim rounded-lg shadow-[0_20px_40px_rgba(26,23,20,0.08)] overflow-hidden">
+        <img alt="Dr.ª Nilva Maria Pimentel" class="w-full h-full object-cover object-top" src="foto1_Nilva.png" onerror="this.style.display='none'"/>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PULL QUOTE -->
+<section class="bg-surface-container py-24 px-margin-mobile md:px-margin-desktop">
+  <div class="max-w-4xl mx-auto text-center flex flex-col items-center gap-8">
+    <span class="material-symbols-outlined text-4xl text-primary opacity-50" style="font-variation-settings:'FILL' 1;">format_quote</span>
+    <blockquote class="font-h2 text-h2 text-on-surface italic">
+      "O direito é uma ferramenta para estruturar relações humanas e resolver conflitos. Quando aplicado com precisão e cuidado genuíno, tem o poder de restaurar a paz de espírito."
+    </blockquote>
+    <cite class="font-label-md text-label-md text-on-surface-variant not-italic uppercase tracking-widest">
+      — Nilva Maria Pimentel
+    </cite>
+  </div>
+</section>
+
+<!-- PRINCÍPIOS FUNDAMENTAIS -->
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-section-gap">
+  <div class="mb-16">
+    <h2 class="font-h1 text-h1 text-on-surface mb-4">Princípios Fundamentais</h2>
+    <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">A base filosófica que orienta cada consulta, negociação e estratégia jurídica.</p>
+  </div>
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-unit auto-rows-[minmax(320px,auto)]">
+    <div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-10 flex flex-col gap-6 md:col-span-2 shadow-[0_8px_30px_rgba(26,23,20,0.04)] hover:shadow-[0_12px_40px_rgba(26,23,20,0.08)] transition-shadow duration-300">
+      <div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center text-primary">
+        <span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1;">flag</span>
+      </div>
+      <h3 class="font-h3 text-h3 text-on-surface">Nossa Missão</h3>
+      <p class="font-body-md text-body-md text-on-surface-variant max-w-prose">
+        Oferecer assessoria jurídica estratégica e personalizada que desmistifica estruturas legais complexas para nossos clientes. Buscamos resultados ótimos por meio de uma defesa rigorosa, preservando a dignidade, os recursos e a tranquilidade de cada cliente ao longo da jornada jurídica.
+      </p>
+    </div>
+    <div class="bg-surface-container-low rounded-xl p-10 flex flex-col gap-6">
+      <div class="w-12 h-12 rounded-full bg-surface-variant flex items-center justify-center text-primary">
+        <span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1;">visibility</span>
+      </div>
+      <h3 class="font-h3 text-h3 text-on-surface">Nossa Visão</h3>
+      <p class="font-body-md text-body-md text-on-surface-variant">
+        Ser reconhecida como o escritório boutique de referência onde a excelência jurídica se une à empatia humana profunda, estabelecendo um novo padrão para a advocacia moderna.
+      </p>
+    </div>
+    <div class="hidden md:block bg-surface-dim rounded-xl relative overflow-hidden h-full min-h-[300px] p-10 flex flex-col justify-end">
+      <div class="absolute inset-0 bg-gradient-to-br from-secondary-fixed-dim to-surface-container"></div>
+      <div class="relative z-10 flex flex-col gap-2">
+        <span class="font-display text-[3.5rem] text-on-surface leading-none" style="font-weight:400;">15+</span>
+        <span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-widest">Anos de Experiência</span>
+        <div class="w-8 h-px bg-primary mt-1"></div>
+      </div>
+    </div>
+    <div class="bg-primary text-on-primary rounded-xl p-10 flex flex-col gap-6 md:col-span-2">
+      <div class="w-12 h-12 rounded-full bg-on-primary/10 flex items-center justify-center text-on-primary">
+        <span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1;">diamond</span>
+      </div>
+      <h3 class="font-h3 text-h3 text-on-primary">Valores Fundamentais</h3>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-4 font-body-md text-body-md text-on-primary/90">
+        <div class="flex items-start gap-3 border-t border-on-primary/20 pt-4">
+          <span class="material-symbols-outlined text-xl flex-shrink-0">check</span>
+          <span><strong>Integridade Acima de Tudo:</strong> Padrões éticos inabaláveis em todos os procedimentos.</span>
+        </div>
+        <div class="flex items-start gap-3 border-t border-on-primary/20 pt-4">
+          <span class="material-symbols-outlined text-xl flex-shrink-0">check</span>
+          <span><strong>Assessoria Empática:</strong> Escuta profunda para compreender o elemento humano de cada caso.</span>
+        </div>
+        <div class="flex items-start gap-3 border-t border-on-primary/20 pt-4">
+          <span class="material-symbols-outlined text-xl flex-shrink-0">check</span>
+          <span><strong>Rigor Meticuloso:</strong> Preparação minuciosa que não deixa nada ao acaso.</span>
+        </div>
+        <div class="flex items-start gap-3 border-t border-on-primary/20 pt-4">
+          <span class="material-symbols-outlined text-xl flex-shrink-0">check</span>
+          <span><strong>Estratégia Transparente:</strong> Comunicação clara sobre riscos e resultados realistas.</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRAJETÓRIA PROFISSIONAL -->
+<section class="max-w-3xl mx-auto px-margin-mobile md:px-margin-desktop py-section-gap">
+  <div class="text-center mb-16">
+    <h2 class="font-h2 text-h2 text-on-surface mb-4">Trajetória Profissional</h2>
+    <p class="font-body-md text-body-md text-on-surface-variant">Uma trajetória definida pelo aprendizado contínuo e pela dedicação inabalável.</p>
+  </div>
+  <div class="relative border-l border-outline-variant ml-4 md:ml-8 space-y-12">
+    <div class="relative pl-8 md:pl-12">
+      <div class="absolute -left-[5px] top-1.5 w-2.5 h-2.5 rounded-full bg-primary ring-4 ring-surface"></div>
+      <span class="font-label-md text-label-md text-primary mb-2 block tracking-widest uppercase">Presente</span>
+      <h3 class="font-h3 text-h3 text-on-surface mb-2">Fundadora e Advogada Principal</h3>
+      <p class="font-body-md text-body-md text-on-surface-variant">
+        Fundou o escritório Nilva Maria Pimentel Advocacia e Consultoria, uma prática boutique focada em litígio civil, direito de família e assessoria previdenciária, oferecendo estratégias personalizadas para uma clientela selecionada.
+      </p>
+    </div>
+    <div class="relative pl-8 md:pl-12">
+      <div class="absolute -left-[5px] top-1.5 w-2.5 h-2.5 rounded-full bg-outline ring-4 ring-surface"></div>
+      <span class="font-label-md text-label-md text-on-surface-variant mb-2 block tracking-widest uppercase">2015</span>
+      <h3 class="font-h3 text-h3 text-on-surface mb-2">Especialização em Direito Civil</h3>
+      <p class="font-body-md text-body-md text-on-surface-variant">
+        Concluiu pós-graduação avançada, aprofundando a expertise em estruturas de litígio complexo e estratégia processual para melhor atender clientes em disputas multifacetadas.
+      </p>
+    </div>
+    <div class="relative pl-8 md:pl-12">
+      <div class="absolute -left-[5px] top-1.5 w-2.5 h-2.5 rounded-full bg-outline ring-4 ring-surface"></div>
+      <span class="font-label-md text-label-md text-on-surface-variant mb-2 block tracking-widest uppercase">2008</span>
+      <h3 class="font-h3 text-h3 text-on-surface mb-2">Inscrição na OAB</h3>
+      <p class="font-body-md text-body-md text-on-surface-variant">
+        Inscrita na Ordem dos Advogados do Brasil, iniciando uma carreira dedicada à defesa rigorosa e à prática ética do direito.
+      </p>
+    </div>
+    <div class="relative pl-8 md:pl-12">
+      <div class="absolute -left-[5px] top-1.5 w-2.5 h-2.5 rounded-full bg-outline ring-4 ring-surface"></div>
+      <span class="font-label-md text-label-md text-on-surface-variant mb-2 block tracking-widest uppercase">2007</span>
+      <h3 class="font-h3 text-h3 text-on-surface mb-2">Bacharelado em Direito</h3>
+      <p class="font-body-md text-body-md text-on-surface-variant">
+        Graduada com distinção, estabelecendo o conhecimento jurídico fundamental e as habilidades analíticas que permanecem a base da prática até hoje.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="bg-surface-variant py-24 px-margin-mobile md:px-margin-desktop border-t border-surface-dim">
+  <div class="max-w-3xl mx-auto text-center flex flex-col items-center gap-8">
+    <h2 class="font-display text-[2.5rem] md:text-display text-on-surface" style="line-height:1.05; letter-spacing:-0.01em;">Pronta para obter clareza?</h2>
+    <p class="font-body-lg text-body-lg text-on-surface-variant">
+      Seja para navegar por uma disputa complexa ou buscar estruturação jurídica preventiva, uma assessoria empática e rigorosa está à sua disposição.
+    </p>
+    <div class="flex flex-col sm:flex-row gap-4 mt-4">
+      <a href="contato.html" class="font-label-md text-label-md uppercase tracking-widest px-8 py-4 bg-primary text-on-primary rounded-DEFAULT hover:bg-surface-tint transition-colors duration-300 flex items-center justify-center gap-2 shadow-[0_8px_20px_rgba(26,23,20,0.12)]">
+        Agendar Consulta
+        <span class="material-symbols-outlined text-sm">arrow_forward</span>
+      </a>
+      <a href="areas.html" class="font-label-md text-label-md uppercase tracking-widest px-8 py-4 bg-transparent border border-outline text-on-surface rounded-DEFAULT hover:bg-surface-container-low transition-colors duration-300 flex items-center justify-center">
+        Ver Áreas de Atuação
+      </a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="w-full border-t border-[#DDD8D1] bg-[#F0EDE8]">
+  <div class="w-full py-12 px-8 flex flex-col md:flex-row justify-between items-center max-w-7xl mx-auto gap-6">
+    <img src="Mlogo_NMP_escrita_Image_logom_NMP.png" alt="Nilva Maria Pimentel" class="h-10 w-auto"/>
+    <p class="font-sans text-sm tracking-wide text-stone-600 text-center">© 2025 Nilva Maria Pimentel. Excelência em Assessoria Jurídica.</p>
+    <nav class="flex flex-wrap justify-center gap-6">
+      <a href="#" class="font-sans text-sm text-stone-500 hover:text-[#C0121C] transition-colors">Política de Privacidade</a>
+      <a href="#" class="font-sans text-sm text-stone-500 hover:text-[#C0121C] transition-colors">Termos de Serviço</a>
+      <a href="#" class="font-sans text-sm text-stone-500 hover:text-[#C0121C] transition-colors">Avisos Legais</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+  const menuBtn = document.getElementById('menu-btn');
+  const mobileMenu = document.getElementById('mobile-menu');
+  menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+</script>
+</body>
+</html>
